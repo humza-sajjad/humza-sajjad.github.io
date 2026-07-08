@@ -11,12 +11,15 @@
 <title>Master's Thesis</title>
 
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/thesis.css">
 
 </head>
 
 <body>
 
-<nav>
+<!-- Navigation bar  -->  
+
+<nav class="thesis-nav">
 
 <div class="logo">
 
@@ -24,151 +27,1308 @@ HS
 
 </div>
 
-<div class="menu">
+<ul>
+
+<li><a href="#overview">Overview</a></li>
+
+<li><a href="#models">Models</a></li>
+
+<li><a href="#workflow">Workflow</a></li>
+
+<li><a href="#matrix">Analysis</a></li>
+
+<li><a href="#results">Results</a></li>
+
+<li><a href="#conclusion">Conclusion</a></li>
+
+<li>
 
 <a href="../index.html">
 
-← Back to Portfolio
+Portfolio
+
+</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+<!-- Thesis Hero Section -->  
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <span class="hero-badge">
+
+            Master's Thesis • Aalto University
+
+        </span>
+
+        <h1>
+
+            Residual Ultimate Strength Assessment of Electrically Powered Ships After Battery Fire
+
+        </h1>
+
+        <p class="hero-subtitle">
+
+            Advanced nonlinear finite element investigation of battery-fire-induced structural degradation in marine vessels using ABAQUS.
+
+        </p>
+
+        <div class="hero-tags">
+
+            <span>ABAQUS</span>
+
+            <span>GMNIA</span>
+
+            <span>Marine Structures</span>
+
+            <span>Battery Fire</span>
+
+        </div>
+
+        <div class="hero-buttons">
+
+            <a href="#highlights" class="btn">
+
+                Explore Research
+
+            </a>
+
+            <a href="../resume/Masters_Thesis.pdf"
+               class="btn secondary">
+
+                Download Thesis
+
+            </a>
+
+        </div>
+
+    </div>
+
+    
+
+    <div class="hero-right">
+
+    <div class="hero-collage">
+
+        <!-- Large Image -->
+        <div class="large">
+
+            <img src="../images/thesis-cover.png"
+                 alt="Master's Thesis">
+
+        </div>
+
+        <!-- Bottom Left -->
+        <div>
+
+            <img src="../images/thesis-cover.png"
+                 alt="Master's Thesis">
+
+        </div>
+
+        <!-- Bottom Right -->
+        <div>
+
+            <img src="../images/thesis-cover.png"
+                 alt="Master's Thesis">
+
+        </div>
+
+        <!-- Wide Bottom -->
+        <div class="wide">
+
+            <img src="../images/thesis-cover.png"
+                 alt="Master's Thesis">
+
+        </div>
+
+    </div>
+
+</div>
+
+    <div class="hero-facts">
+
+    <div class="fact role">
+        <strong>Role</strong>
+        <span>Research Engineer</span>
+    </div>
+
+    <div class="fact duration">
+        <strong>Duration</strong>
+        <span>8 Months</span>
+    </div>
+
+    <div class="fact institution">
+        <strong>Institution</strong>
+        <span>Aalto University</span>
+    </div>
+
+    <div class="fact project">
+        <strong>Project</strong>
+        <span>Master's Thesis</span>
+    </div>
+
+</div>
+</section>
+
+<div class="scroll-indicator">
+
+    ↓ Scroll to Explore ↓
+
+</div>
+
+<!-- Research Highlights Section -->  
+
+<section id="highlights" class="highlights">
+
+    <h2>Research Highlights</h2>
+
+    <div class="highlights-grid">
+
+        <div class="highlight-card">
+
+            <h3>2</h3>
+
+            <p>Ship Configurations</p>
+
+            <span>Tanker & Passenger Ferry</span>
+
+        </div>
+
+        <div class="highlight-card">
+
+            <h3>6</h3>
+
+            <p>Simulation Cases</p>
+
+            <span>Intact, 5 MWh & 25 MWh</span>
+
+        </div>
+
+        <div class="highlight-card">
+
+            <h3>GMNIA</h3>
+
+            <p>Advanced Nonlinear Analysis</p>
+
+            <span>Ultimate Strength Assessment</span>
+
+        </div>
+
+        <div class="highlight-card">
+
+            <h3>ABAQUS</h3>
+
+            <p>Finite Element Software</p>
+
+            <span>Marine Structural Analysis</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Project at a glance Section -->  
+
+<section class="summary">
+
+<h2>
+
+Project at a Glance
+
+</h2>
+
+<div class="summary-grid">
+
+<div class="summary-card">
+
+<h3>Software</h3>
+
+<p>ABAQUS</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>Analysis</h3>
+
+<p>GMNIA</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>Structures</h3>
+
+<p>Tanker & Ferry</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>Battery Cases</h3>
+
+<p>5 MWh & 25 MWh</p>
+
+</div>
+
+<div class="summary-card">
+
+<h3>Duration</h3>
+
+<p>2024–2025</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Engineering Challenge Section --> 
+
+<section>
+
+<h2>Why This Research Matters</h2>
+
+<p>
+
+As battery-powered vessels become more common, understanding how
+thermal runaway affects structural integrity is increasingly
+important.
+
+The objective of this research was to quantify the remaining
+ultimate strength of ship structures after severe thermal damage
+using advanced nonlinear finite element analysis.
+
+</p>
+
+</section>
+
+<!-- Methodology Section --> 
+
+<section id="methodology">
+
+<h2>Engineering Methodology</h2>
+
+<p>
+
+The study followed a structured nonlinear finite element workflow
+from geometry preparation to residual strength evaluation.
+
+</p>
+
+<div class="timeline">
+
+<div class="step">
+
+<div class="circle">1</div>
+
+<h3>Geometry</h3>
+
+<p>Create tanker and ferry FE models.</p>
+
+</div>
+
+<div class="step">
+
+<div class="circle">2</div>
+
+<h3>Mesh</h3>
+
+<p>Generate shell element mesh.</p>
+
+</div>
+
+<div class="step">
+
+<div class="circle">3</div>
+
+<h3>Buckling</h3>
+
+<p>Obtain eigenvalue mode shapes.</p>
+
+</div>
+
+<div class="step">
+
+<div class="circle">4</div>
+
+<h3>GMNIA</h3>
+
+<p>Perform nonlinear collapse analysis.</p>
+
+</div>
+
+<div class="step">
+
+<div class="circle">5</div>
+
+<h3>Comparison</h3>
+
+<p>Evaluate residual strength.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Skills demonstrated Section --> 
+
+<section>
+
+<<section id="skills-demonstrated">
+
+<h2>Engineering Skills Demonstrated</h2>
+
+<div class="skills-grid">
+
+<div>Finite Element Modelling</div>
+
+<div>Nonlinear Structural Analysis</div>
+
+<div>GMNIA</div>
+
+<div>Buckling Analysis</div>
+
+<div>Shell Element Modelling</div>
+
+<div>Residual Strength Assessment</div>
+
+<div>Engineering Research</div>
+
+<div>Technical Report Writing</div>
+
+</div>
+
+</section>
+
+<!-- Project Facts Section --> 
+
+
+<!-- Scope of work Section -->  
+
+<section class="scope">
+
+<h2>
+
+Scope of Work
+
+</h2>
+
+<p>
+
+A complete nonlinear finite element methodology was developed and
+applied to two vessel types under three operating conditions.
+
+</p>
+
+<ul>
+
+<li>✓ Intact structural assessment</li>
+
+<li>✓ Battery fire damage (5 MWh)</li>
+
+<li>✓ Battery fire damage (25 MWh)</li>
+
+<li>✓ Residual ultimate strength evaluation</li>
+
+<li>✓ Comparison between tanker and passenger ferry</li>
+
+</ul>
+
+</section>
+
+<!-- Considered models Section --> 
+<!-- <section class="models"> -->
+    <section id="models">
+
+<h2>
+Models Considered
+
+</h2>
+
+<div class="models-grid">
+
+<div class="model-card">
+
+<img src="../images/thesis/tanker-mesh.png">
+
+<h3>Tanker</h3>
+
+<p>
+
+Oil/Chemical Tanker
+
+</p>
+
+</div>
+
+<div class="model-card">
+
+<img src="../images/thesis/ferry.PNG">
+
+<h3>Passenger Ferry</h3>
+
+<p>
+
+Battery-powered Passenger Vessel
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Simulation Matrix Section --> 
+
+<section id="dashboard">
+
+<h2>
+
+    Simulation Dashboard
+
+</h2>
+
+<p>
+
+Select a simulation case to view the engineering results.
+
+</p>
+
+<div class="dashboard-grid">
+
+<a href="#tanker-intact" class="dash-card">
+
+<h3>Tanker</h3>
+
+<p>Intact Structure</p>
+
+</a>
+
+<a href="#tanker-5" class="dash-card">
+
+<h3>Tanker</h3>
+
+<p>Battery Fire (5 MWh)</p>
+
+</a>
+
+<a href="#tanker-25" class="dash-card">
+
+<h3>Tanker</h3>
+
+<p>Battery Fire (25 MWh)</p>
+
+</a>
+
+<a href="#ferry-intact" class="dash-card">
+
+<h3>Ferry</h3>
+
+<p>Intact Structure</p>
+
+</a>
+
+<a href="#ferry-5" class="dash-card">
+
+<h3>Ferry</h3>
+
+<p>Battery Fire (5 MWh)</p>
+
+</a>
+
+<a href="#ferry-25" class="dash-card">
+
+<h3>Ferry</h3>
+
+<p>Battery Fire (25 MWh)</p>
 
 </a>
 
 </div>
 
-</nav>
+</section>
 
-<section>
+<!-- Results Explorer Section --> 
 
-<h1>
+<section id="results">
 
-Residual Ultimate Strength Assessment of a Ferry After Battery Fire
+<h2>Results Explorer</h2>
 
-</h1>
+<p>
+
+Compare the structural behaviour of the tanker and ferry under
+baseline and battery fire conditions.
+
+</p>
+
+</section>
+
+<section class="comparison-section">
+
+<h2>Tanker</h2>
+
+<div class="comparison-grid">
+
+<div class="comparison-card">
+
+<h3>Baseline</h3>
+
+<div class="image-placeholder">
+
+Image
+
+</div>
+
+<p>
+
+Intact structural condition used as reference.
+
+</p>
+
+</div>
+
+<div class="comparison-card">
+
+<h3>5 MWh Fire</h3>
+
+<div class="image-placeholder">
+
+Image
+
+</div>
+
+<p>
+
+Moderate thermal degradation.
+
+</p>
+
+</div>
+
+<div class="comparison-card">
+
+<h3>25 MWh Fire</h3>
+
+<div class="image-placeholder">
+
+Image
+
+</div>
+
+<p>
+
+Severe thermal damage.
+
+</p>
+
+</div>
+
+</div>
+<div class="observation">
+
+<h3>Engineering Observation</h3>
+
+<p>
+
+Compared with the baseline condition, thermal damage caused a progressive
+reduction in structural stiffness and ultimate strength. The 25 MWh
+scenario produced the most pronounced degradation.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="comparison-section">
+
+<h2>Passenger Ferry</h2>
+
+<div class="comparison-grid">
+
+<div class="comparison-card">
+
+<h3>Baseline</h3>
+
+<div class="image-placeholder">
+
+Image
+
+</div>
+
+<p>
+
+Intact structural condition used as reference.
+
+</p>
+
+</div>
+
+<div class="comparison-card">
+
+<h3>5 MWh Fire</h3>
+
+<div class="image-placeholder">
+
+Image
+
+</div>
+
+<p>
+
+Moderate thermal degradation.
+
+</p>
+
+</div>
+
+<div class="comparison-card">
+
+<h3>25 MWh Fire</h3>
+
+<div class="image-placeholder">
+
+Image
+
+</div>
+
+<p>
+
+Severe thermal damage.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="observation">
+
+<h3>Engineering Observation</h3>
+
+<p>
+
+Compared with the baseline condition, thermal damage caused a progressive
+reduction in structural stiffness and ultimate strength. The 25 MWh
+scenario produced the most pronounced degradation.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Engineering Challenges Solved Section --> 
+
+<section id="challenges" class="challenges">
+
+<h2>
+
+Engineering Challenges Solved
+
+</h2>
+
+<p class="section-intro">
+
+This research addressed several complex engineering challenges related to
+the structural safety of battery-powered vessels.
+
+</p>
+
+<div class="challenge-list">
+
+<div class="challenge-card">
+
+<div class="challenge-left">
 
 <h3>
 
-Master's Thesis
+Challenge
 
 </h3>
 
 <p>
 
-<b>University:</b> Aalto University
+How can the residual strength of a ship be evaluated after a lithium-ion
+battery fire?
 
 </p>
+
+</div>
+
+<div class="challenge-right">
+
+<h3>
+
+Solution
+
+</h3>
 
 <p>
 
-<b>Software:</b>
-
-ABAQUS
+Developed a nonlinear GMNIA workflow in ABAQUS capable of predicting the
+post-fire ultimate strength of damaged ship structures.
 
 </p>
+
+</div>
+
+</div>
+
+<div class="challenge-card">
+
+<div class="challenge-left">
+
+<h3>
+
+Challenge
+
+</h3>
 
 <p>
 
-<b>Analysis Type:</b>
-
-Geometrically and Materially Nonlinear Finite Element Analysis (GMNIA)
+How does battery capacity influence structural degradation?
 
 </p>
 
-<img src="../images/thesis-cover.jpg" alt="Master Thesis">
+</div>
+
+<div class="challenge-right">
+
+<h3>
+
+Solution
+
+</h3>
+
+<p>
+
+Compared intact, 5 MWh and 25 MWh fire scenarios to quantify reductions
+in residual ultimate strength.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="challenge-card">
+
+<div class="challenge-left">
+
+<h3>
+
+Challenge
+
+</h3>
+
+<p>
+
+Do different vessel configurations respond differently to thermal damage?
+
+</p>
+
+</div>
+
+<div class="challenge-right">
+
+<h3>
+
+Solution
+
+</h3>
+
+<p>
+
+Performed a comparative assessment of an oil/chemical tanker and a
+battery-powered passenger ferry using identical analysis procedures.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
 
 </section>
 
-<section>
+<!-- Key Takeaways Section --> 
 
-<h2>
+<section id="takeaways" class="takeaways">
 
-Project Overview
+    <h2>Key Contributions</h2>
 
-</h2>
+    <div class="takeaway-grid">
 
-<p>
+        <div class="takeaway-card">
+            <h3>Advanced GMNIA Workflow</h3>
+            <p>
+                Developed a complete nonlinear finite element methodology in
+                ABAQUS to evaluate the residual ultimate strength of damaged
+                ship structures after battery fire.
+            </p>
+        </div>
 
-This research investigates the structural integrity of electrically powered passenger ships after lithium-ion battery thermal runaway.
+        <div class="takeaway-card">
+            <h3>Comparative Structural Assessment</h3>
+            <p>
+                Performed a comparative study on two vessel configurations—
+                an oil/chemical tanker and a passenger ferry—to evaluate their
+                structural response under identical fire scenarios.
+            </p>
+        </div>
 
-The study evaluates the residual ultimate strength of damaged ship structures using advanced nonlinear finite element analysis.
+        <div class="takeaway-card">
+            <h3>Battery Fire Scenarios</h3>
+            <p>
+                Investigated intact, 5 MWh and 25 MWh battery fire conditions
+                to quantify the influence of thermal degradation on structural
+                performance.
+            </p>
+        </div>
 
-</p>
+        <div class="takeaway-card">
+            <h3>Engineering Decision Support</h3>
+            <p>
+                Quantified the reduction in residual ultimate strength and
+                demonstrated how battery capacity influences the collapse
+                behaviour of electrically powered vessels.
+            </p>
+        </div>
+
+    </div>
 
 </section>
 
-<section>
+<!-- Engineering Impact Section --> 
 
-<h2>
+<section id="impact" class="impact">
 
-Engineering Challenge
+    <h2>Engineering Impact</h2>
 
-</h2>
+    <p>
 
-<p>
+        As the maritime industry transitions towards battery-powered and
+        hybrid-electric vessels, understanding the structural consequences
+        of lithium-ion battery fires has become increasingly important.
 
-Large battery systems introduce fire scenarios that can significantly weaken ship structures.
+    </p>
 
-The objective was to quantify how much structural capacity remains after severe thermal damage.
+    <p>
 
-</p>
+        This research presents a practical nonlinear finite element
+        methodology for evaluating the residual ultimate strength of
+        fire-damaged ship structures. The developed workflow can support
+        future structural safety assessments, improve engineering
+        decision-making during ship design, and contribute to the safe
+        adoption of sustainable marine technologies.
+
+    </p>
+
+    <blockquote>
+
+        "Engineering is not only about predicting structural failure—it is
+        about designing safer systems before failure occurs."
+
+    </blockquote>
 
 </section>
 
-<section>
+<!-- Comparison Section --> 
+
+<section id="tanker-intact">
 
 <h2>
 
-Software & Techniques
+Tanker — Intact Structure
 
 </h2>
+
+<div class="comparison">
+
+<div class="image-placeholder">
+
+Image
+
+</div>
+
+<div>
+
+<h3>Objective</h3>
+
+<p>
+
+Baseline structural assessment before thermal damage.
+
+</p>
+
+<h3>Observations</h3>
 
 <ul>
 
-<li>ABAQUS</li>
+<li>Uniform stress distribution</li>
 
-<li>Eigenvalue Buckling Analysis</li>
+<li>No thermal degradation</li>
 
-<li>GMNIA</li>
-
-<li>Shell Element Modelling</li>
-
-<li>Progressive Damage Simulation</li>
-
-<li>Residual Strength Assessment</li>
+<li>Reference ultimate strength</li>
 
 </ul>
 
+</div>
+
+</div>
+
+<div class="metrics">
+
+<div>
+
+<h4>Maximum Stress</h4>
+
+<p>xxx MPa</p>
+
+</div>
+
+<div>
+
+<h4>Residual Strength</h4>
+
+<p>96%</p>
+
+</div>
+
+<div>
+
+<h4>Collapse Mode</h4>
+
+<p>Global Buckling</p>
+
+</div>
+
+</div>
+
 </section>
 
-<section>
+<!-- Results Section --> 
+
+<section id="results">
 
 <h2>
 
-Key Results
+Representative Results
 
 </h2>
 
+<div class="results-layout">
+
+<div class="result-card">
+
+<h3>
+
+Intact Condition
+
+</h3>
+
+<div class="placeholder">
+
+Image Coming Soon
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>
+
+Battery Fire (5 MWh)
+
+</h3>
+
+<div class="placeholder">
+
+Image Coming Soon
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<h3>
+
+Battery Fire (25 MWh)
+
+</h3>
+
+<div class="placeholder">
+
+Image Coming Soon
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Engineering Insights Section --> 
+
+
+
+<!-- Project Snapshot Section -->  
+
+
+<!--Table of contents section-->  
+
+<!-- <section class="toc">
+
+<h2>Contents</h2>
+
 <ul>
 
-<li>Developed a nonlinear FE methodology for post-fire assessment.</li>
+<li><a href="#overview">Project Overview</a></li>
 
-<li>Compared tanker and passenger ship structures.</li>
+<li><a href="#challenge">Engineering Challenge</a></li>
 
-<li>Quantified reductions in residual ultimate strength.</li>
+<li><a href="#workflow">Simulation Workflow</a></li>
 
-<li>Evaluated structural redundancy after thermal damage.</li>
+<li><a href="#model">Finite Element Model</a></li>
+
+<li><a href="#materials">Material Model</a></li>
+
+<li><a href="#boundary">Boundary Conditions</a></li>
+
+<li><a href="#buckling">Buckling Analysis</a></li>
+
+<li><a href="#results">Results</a></li>
+
+<li><a href="#conclusion">Engineering Conclusions</a></li>
 
 </ul>
+
+</section> -->
+
+<!-- <section id="model">
+
+<h2>Finite Element Model</h2>
+
+<img src="../images/thesis/ship-model.png"
+class="case-image">
+
+<p>
+
+A three-dimensional finite element model of the passenger vessel was
+developed in ABAQUS using shell and beam elements to accurately
+represent the structural response under longitudinal bending.
+
+</p>
 
 </section>
 
 <section>
 
-<a href="../index.html" class="btn">
+<h2>Finite Element Mesh</h2>
 
-← Return to Portfolio
+<img src="../images/thesis/mesh.png"
+class="case-image">
 
-</a>
+<p>
+
+A structured finite element mesh was generated to achieve an appropriate
+balance between computational efficiency and solution accuracy.
+
+</p>
 
 </section>
+
+<section id="boundary">
+
+<h2>Boundary Conditions</h2>
+
+<img src="../images/thesis/boundary.png"
+class="case-image">
+
+<p>
+
+Boundary conditions and loading were applied to reproduce global hull
+girder bending while maintaining numerical stability during nonlinear
+analysis.
+
+</p>
+
+</section>
+
+<section id="buckling">
+
+<h2>Eigenvalue Buckling Analysis</h2>
+
+<img src="../images/thesis/buckling.png"
+class="case-image">
+
+<p>
+
+Linear eigenvalue buckling analysis was first performed to obtain the
+initial buckling mode shapes used for introducing geometric
+imperfections into the nonlinear analysis.
+
+</p>
+
+</section>
+
+<section id="results">
+
+<h2>Key Engineering Results</h2>
+
+<div class="results-grid">
+
+<div class="result-box">
+
+<h3>Residual Strength</h3>
+
+<p>
+
+Residual ultimate strength reduction ranged from approximately 5% to
+23%, depending on vessel configuration and thermal damage scenario.
+
+</p>
+
+</div>
+
+<div class="result-box">
+
+<h3>Structural Behaviour</h3>
+
+<p>
+
+Passenger ship configurations retained greater residual strength due to
+their higher structural redundancy.
+
+</p>
+
+</div>
+
+<div class="result-box">
+
+<h3>Methodology</h3>
+
+<p>
+
+A complete nonlinear assessment methodology was developed for evaluating
+post-fire structural integrity.
+
+</p>
+
+</div>
+
+</div>
+
+</section> -->
+
+
+<!--Project detail section-->  
+
+<!-- <section id="overview">
+
+<h2>Project Overview</h2>
+
+<p>
+
+As the maritime industry transitions toward electric propulsion,
+large lithium-ion battery systems introduce new fire safety challenges.
+
+While battery thermal runaway has been extensively studied from a fire
+safety perspective, its effect on the structural integrity of ship
+hulls remains less understood.
+
+This project developed a nonlinear finite element methodology
+to evaluate the remaining load-carrying capacity of passenger vessels
+after severe battery fire damage.
+
+</p>
+
+</section> -->
+
+<!-- <section>
+
+<h2>Engineering Objectives</h2>
+
+<ul>
+
+<li>Develop a nonlinear FE methodology.</li>
+
+<li>Model thermal damage scenarios.</li>
+
+<li>Evaluate residual ultimate strength.</li>
+
+<li>Compare passenger ships and tankers.</li>
+
+<li>Quantify structural capacity reduction.</li>
+
+</ul>
+
+</section> -->
+
+<!-- <section>
+
+<h2>Engineering Workflow</h2>
+
+<div class="timeline">
+
+<div>1<br>Geometry Preparation</div>
+
+<div>2<br>Mesh Generation</div>
+
+<div>3<br>Buckling Analysis</div>
+
+<div>4<br>Imperfection Introduction</div>
+
+<div>5<br>GMNIA</div>
+
+<div>6<br>Residual Strength</div>
+
+</div>
+
+</section> -->
+
+
+
+
+
+
+<!-- <section>
+
+<h2>Simulation Workflow</h2>
+
+<div class="workflow">
+
+<div>CAD Geometry</div>
+
+<div>Finite Element Mesh</div>
+
+<div>Boundary Conditions</div>
+
+<div>Buckling Analysis</div>
+
+<div>GMNIA</div>
+
+<div>Residual Strength</div>
+
+</div>
+
+</section> -->
 
 </body>
 
